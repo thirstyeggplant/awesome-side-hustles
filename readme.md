@@ -84,6 +84,7 @@ Low pay per hour; fine for spare minutes, not a living.
 - [Respondent](https://www.respondent.io) - Paid interviews for market research, often for professionals.
 - [Amazon Mechanical Turk](https://www.mturk.com) - Very small tasks for very small payments.
 - [Clickworker](https://www.clickworker.com) - Small tasks of writing, sorting and checking data.
+- [CinchDollars](https://www.cinchdollars.com/paid-surveys) - Paid online surveys with PayPal, gift card, and regional payouts, plus free zero-login hourly ROI and payout fee calculators.
 
 ## Tax and setting up
 
